@@ -1,0 +1,987 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Markography Clicks — Wedding &amp; Portrait Photographer in Mumbai, India</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Instrument+Serif:ital@0;1&amp;family=Manrope:wght@400;500;600;700;800&amp;display=swap">
+<link rel="stylesheet" href="css/home.css">
+<script src="js/gsap.min.js" defer></script>
+<script src="js/ScrollTrigger.min.js" defer></script>
+<script src="js/site.js" defer></script>
+<script src="js/home.js" defer></script>
+</head>
+<body>
+<div class="site theme-light theme-pastel" style="--red: #5B7F52">
+<!-- ================= LOADER (camera iris) ================= -->
+<div data-if="loaderOn" hidden class="loader" role="status" aria-live="polite" aria-label="Loading Markography Clicks">
+    <div class="ld-top">
+      <span class="ld-brand"><svg class="logo-seal" viewBox="0 0 300 300" aria-hidden="true"><defs><path id="ldSealPath" d="M150,150 m-112,0 a112,112 0 1,1 224,0 a112,112 0 1,1 -224,0"></path></defs><circle class="seal-outer" cx="150" cy="150" r="143"></circle><g class="seal-spin"><circle class="seal-knurl" cx="150" cy="150" r="134"></circle><text class="seal-txt"><textPath href="#ldSealPath" textLength="690" lengthAdjust="spacing">MARKOGRAPHY CLICKS · MARKOGRAPHY CLICKS ·</textPath></text></g><circle class="seal-ring" cx="150" cy="150" r="92" stroke-width="4"></circle><text class="seal-m" x="140" y="192" text-anchor="middle" style="font: 400 120px 'Anton', Impact, sans-serif">M</text><text class="seal-c" x="198" y="206" text-anchor="middle" style="font: italic 400 96px 'Instrument Serif', Georgia, serif">c</text></svg>Markography Clicks</span>
+      <span class="ld-tag hide-sm">Wedding · Portrait · Stories</span>
+    </div>
+    <div class="ld-stage" aria-hidden="true">
+      <div class="ld-grip"></div>
+      <div class="ld-band"></div>
+      <svg class="ld-scale" viewBox="0 0 100 100"><defs><path id="ldPath" d="M50,50 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0"></path></defs><circle cx="50" cy="50" r="40.5"></circle><text><textPath href="#ldPath">MARKOGRAPHY CLICKS · 50MM · 1:1.4 · ∞ · Lens made with love · </textPath></text></svg>
+      <div class="ld-redring"></div>
+      <div class="ld-aperture">
+        <div class="ld-photo" id="ld-photo">
+            <div class="ph ld-shot">
+              <img srcset="assets/7abadde88ff0bde34d9fcc2b8c7cf980-480.jpg 480w, assets/7abadde88ff0bde34d9fcc2b8c7cf980-800.jpg 800w, assets/7abadde88ff0bde34d9fcc2b8c7cf980.jpg 900w" sizes="100vw" src="assets/7abadde88ff0bde34d9fcc2b8c7cf980.jpg" style="object-position:50% 50%" width="900" height="900" alt="" loading="eager" decoding="async">
+            </div>
+            <div class="ph ld-shot">
+              <img srcset="assets/966ccabedff2461e399e181711917e12-480.jpg 480w, assets/966ccabedff2461e399e181711917e12-800.jpg 800w, assets/966ccabedff2461e399e181711917e12.jpg 900w" sizes="100vw" src="assets/966ccabedff2461e399e181711917e12.jpg" style="object-position:50% 50%" width="900" height="900" alt="" loading="eager" decoding="async">
+            </div>
+            <div class="ph ld-shot">
+              <img srcset="assets/ca8bf6c5b3a2741555b0d23824f71e9d-480.jpg 480w, assets/ca8bf6c5b3a2741555b0d23824f71e9d-800.jpg 800w, assets/ca8bf6c5b3a2741555b0d23824f71e9d.jpg 1290w" sizes="100vw" src="assets/ca8bf6c5b3a2741555b0d23824f71e9d.jpg" style="object-position:30% 50%" width="1290" height="910" alt="" loading="eager" decoding="async">
+            </div>
+            <div class="ph ld-shot">
+              <img srcset="assets/ab8e66ddc56e401508fce0996ff02139-480.jpg 480w, assets/ab8e66ddc56e401508fce0996ff02139-800.jpg 800w, assets/ab8e66ddc56e401508fce0996ff02139.jpg 1324w" sizes="100vw" src="assets/ab8e66ddc56e401508fce0996ff02139.jpg" style="object-position:42% 60%" width="1324" height="878" alt="" loading="eager" decoding="async">
+            </div>
+            <div class="ph ld-shot">
+              <img srcset="assets/db812cc7a83a65fed8b62cc55d8742a8-480.jpg 480w, assets/db812cc7a83a65fed8b62cc55d8742a8.jpg 602w" sizes="100vw" src="assets/db812cc7a83a65fed8b62cc55d8742a8.jpg" style="object-position:50% 45%" width="602" height="910" alt="" loading="eager" decoding="async">
+            </div>
+        </div>
+        <svg class="ld-blades" id="ld-blades" viewBox="0 0 100 100" preserveAspectRatio="none">
+          <line></line><line></line><line></line><line></line><line></line><line></line><line></line><line></line>
+        </svg>
+      </div>
+      <div class="ld-glass"></div>
+    </div>
+    <div class="ld-bottom">
+      <span class="ld-count"><span id="ld-count">000</span><small>%</small></span>
+      <span class="ld-frame"><i></i><span id="ld-frame">FRAME 01</span></span>
+    </div>
+  </div>
+<script>
+/* Show the intro once per visit. Runs before the page paints, so nothing flashes. */
+(function () {
+  try { if (sessionStorage.getItem('markography-intro') === '1') return; } catch (e) {}
+  document.querySelector('.loader').hidden = false;
+  document.querySelector('.site').classList.add('is-loading');
+})();
+</script>
+
+<a href="#main" class="sr">Skip to content</a>
+<!-- ================= NAV ================= -->
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="logo" aria-label="Markography Clicks — home">
+      <svg class="logo-seal" viewBox="0 0 300 300" aria-hidden="true"><defs><path id="navSealPath" d="M150,150 m-112,0 a112,112 0 1,1 224,0 a112,112 0 1,1 -224,0"></path></defs><circle class="seal-outer" cx="150" cy="150" r="143"></circle><g class="seal-spin"><circle class="seal-knurl" cx="150" cy="150" r="134"></circle><text class="seal-txt"><textPath href="#navSealPath" textLength="690" lengthAdjust="spacing">MARKOGRAPHY CLICKS · MARKOGRAPHY CLICKS ·</textPath></text></g><circle class="seal-ring" cx="150" cy="150" r="92" stroke-width="4"></circle><text class="seal-m" x="140" y="192" text-anchor="middle" style="font: 400 120px 'Anton', Impact, sans-serif">M</text><text class="seal-c" x="198" y="206" text-anchor="middle" style="font: italic 400 96px 'Instrument Serif', Georgia, serif">c</text></svg>
+      <span style="display: flex; flex-direction: column">
+        <span class="logo-word">Markography</span>
+        <span class="logo-sub">Clicks</span>
+      </span>
+    </a>
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="About.html">About</a></li>
+        <li><a href="Services.html">Services</a></li>
+        <li><a href="Work.html">Our Work</a></li>
+        <li><a href="#stories">Testimonials</a></li>
+        <li><a href="Faq.html">FAQ</a></li>
+        <li><a href="Contact.html">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <button type="button" class="icon-btn theme-btn" aria-label="Switch to light theme" title="Switch to light theme" data-act="toggleTheme">
+        <svg data-if="isDark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"></path></svg>
+        <svg data-if="isLight" hidden viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"></path></svg>
+      </button>
+      <a href="Contact.html" class="btn btn-red">Book a shoot</a>
+      <button type="button" class="icon-btn burger" aria-label="Open menu" aria-expanded="false" aria-controls="mnav" data-act="toggleMenu">
+        <svg data-if="menuClosed" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M4 8h16M4 16h16"></path></svg>
+        <svg data-if="menuOpen" hidden viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+      </button>
+    </div>
+  </div>
+  <nav data-if="menuOpen" hidden class="mnav" id="mnav" aria-label="Mobile">
+      <a href="About.html">About</a>
+      <a href="Services.html">Services</a>
+      <a href="Work.html">Our Work</a>
+      <a href="#process">How we work</a>
+      <a href="#stories">Testimonials</a>
+      <a href="Faq.html">FAQ</a>
+      <a href="Contact.html">Contact</a>
+      <a href="Contact.html" class="btn btn-red">Book your photoshoot</a>
+    </nav>
+</header>
+<main id="main">
+<!-- ================= HERO ================= -->
+<section class="hero" id="top" aria-labelledby="hero-h">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow rise d1"><b>●</b> Wedding &amp; portrait photography · Mumbai, India</p>
+      <h1 class="display hero-h rise d2" id="hero-h">We don’t just capture moments.<span class="serif-i red-ink">We preserve emotions.</span></h1>
+      <p class="lead rise d3">From beautiful wedding stories to intimate couple portraits, we capture the moments that deserve to last forever.</p>
+      <div class="hero-ctas rise d4">
+        <a href="#work" class="btn btn-light">Explore Our Work
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+        </a>
+        <a href="#enquire" class="btn btn-red">Book Your Photoshoot
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+        </a>
+      </div>
+      <div class="hero-foot rise d5">
+        <a href="#about" class="scroll-ind"><span class="scroll-line" aria-hidden="true"></span>Scroll</a>
+        <ul class="hero-tags" aria-label="Specialities">
+          <li>Weddings</li><li>Pre-wedding</li><li>Maternity</li><li>Portraits</li>
+        </ul>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="vf" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      <div class="ph arch r-45 tone-gold reveal">
+        <img srcset="assets/ab8e66ddc56e401508fce0996ff02139-480.jpg 480w, assets/ab8e66ddc56e401508fce0996ff02139-800.jpg 800w, assets/ab8e66ddc56e401508fce0996ff02139.jpg 1324w" sizes="(max-width: 640px) 134vw, (max-width: 980px) 104vw, 64vw" src="assets/ab8e66ddc56e401508fce0996ff02139.jpg" style="object-position:42% 60%" width="1324" height="878" alt="Couple embracing in an open field at sunset" fetchpriority="high" decoding="async">
+      </div>
+      <span class="rec" aria-hidden="true"><i></i>REC</span>
+      <div class="ph print r-34 tone-ember">
+        <img srcset="assets/ca8bf6c5b3a2741555b0d23824f71e9d-480.jpg 480w, assets/ca8bf6c5b3a2741555b0d23824f71e9d-800.jpg 800w, assets/ca8bf6c5b3a2741555b0d23824f71e9d.jpg 1290w" sizes="(max-width: 640px) 70vw, (max-width: 980px) 50vw, 31vw" src="assets/ca8bf6c5b3a2741555b0d23824f71e9d.jpg" style="object-position:30% 50%" width="1290" height="910" alt="Laughing bride in yellow pouring rice over the groom under flower garlands" decoding="async">
+      </div>
+      <div class="lens" aria-hidden="true">
+        <div class="lens-ring"></div>
+        <div class="lens-glass"></div>
+        <svg viewBox="0 0 100 100"><defs><path id="lensPath" d="M50,50 m-43,0 a43,43 0 1,1 86,0 a43,43 0 1,1 -86,0"></path></defs><text><textPath href="#lensPath">MARKOGRAPHY · 85MM · 1:1.4 · PORTRAIT · ∞</textPath></text></svg>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Marquee band -->
+<div class="band-clip">
+<div class="band" aria-hidden="true">
+  <div class="band-track">
+    <span>Weddings</span><span>Pre-Wedding</span><span>Engagements</span><span>Couples</span><span>Maternity</span><span>Birthdays</span><span>Corporate</span>
+    <span>Weddings</span><span>Pre-Wedding</span><span>Engagements</span><span>Couples</span><span>Maternity</span><span>Birthdays</span><span>Corporate</span>
+  </div>
+</div>
+</div>
+<!-- ================= ABOUT — horizontal parallax ================= -->
+<section class="hz" id="about" aria-labelledby="about-h" aria-roledescription="carousel">
+ <div class="hz-sticky">
+  <div class="hz-scroller" id="hz-scroller" tabindex="0" aria-label="About us and featured shoots. Scroll sideways or use the tabs below.">
+   <div class="hz-track" id="hz-track">
+   <!-- Slide 1: About us -->
+   <article class="hz-slide hz-about" aria-roledescription="slide" aria-label="1 of 5: About us">
+    <span class="hz-num" data-depth="0.45" aria-hidden="true">01</span>
+    <span class="hz-word" data-depth="0.3" aria-hidden="true">STORIES</span>
+  <div class="wrap hz-inner">
+    <div class="hz-media about-media">
+     <div class="hz-main" data-depth="-0.08">
+      <div class="ph main r-45 tone-dusk">
+        <img srcset="assets/0b899eb6067e31366ea08b5817f62af5-480.jpg 480w, assets/0b899eb6067e31366ea08b5817f62af5-800.jpg 800w, assets/0b899eb6067e31366ea08b5817f62af5.jpg 1100w" sizes="(max-width: 640px) 70vw, (max-width: 980px) 62vw, 33vw" src="assets/0b899eb6067e31366ea08b5817f62af5.jpg" style="object-position:50% 0%" width="1100" height="1379" alt="Markography Clicks photographer smiling in sunglasses, seated outdoors" loading="lazy" decoding="async">
+      </div>
+     </div>
+     <div class="hz-second" data-depth="0.22">
+      <div class="ph r-11 tone-marigold">
+        <img srcset="assets/966ccabedff2461e399e181711917e12-480.jpg 480w, assets/966ccabedff2461e399e181711917e12-800.jpg 800w, assets/966ccabedff2461e399e181711917e12.jpg 900w" sizes="(max-width: 640px) 37vw, (max-width: 980px) 30vw, 17vw" src="assets/966ccabedff2461e399e181711917e12.jpg" style="object-position:50% 50%" width="900" height="900" alt="Markography Clicks photographer filming an event with a camera on a gimbal" loading="lazy" decoding="async">
+      </div>
+     </div>
+      <span class="tag-circ" aria-hidden="true">Behind<br>the lens</span>
+    </div>
+    <div class="about-copy hz-copy" data-depth="0.1">
+      <p class="eyebrow"><b>01</b> About us</p>
+      <h2 class="display h2" id="about-h">Every frame begins with <span class="serif-i red-ink" style="text-transform: none">listening.</span></h2>
+      <p>Pranay Dingankar is a Mumbai-based photographer who believes the best photographs aren’t staged — they’re noticed. The stolen glance during the pheras, a grandmother’s hand on a shoulder, the laugh nobody planned.</p>
+      <p>We work quietly, read the room and let your day unfold on its own terms — then shape what we find with light, composition and patient editing, so your story looks the way it felt.</p>
+      <div class="principles">
+        <div><h3>Unposed first</h3><p>Real moments over rehearsed poses, guided only when it helps.</p></div>
+        <div><h3>Light as language</h3><p>Golden hour, mandap glow, window light — used with intent.</p></div>
+        <div><h3>Care to the last frame</h3><p>Thoughtful curation and editing before anything reaches you.</p></div>
+      </div>
+      <p class="sig serif-i">Pranay Dingankar<small>Founder &amp; Lead Photographer</small></p>
+    </div>
+  </div>
+   </article>
+   <!-- Slides 2–5: featured shoots (data in this.content.features) -->
+   <article class="hz-slide flip" aria-roledescription="slide" aria-label="2 of 5: Wedding Photography">
+    <span class="hz-num" data-depth="0.45" aria-hidden="true">02</span>
+    <span class="hz-word" data-depth="0.3" aria-hidden="true">SHAADI</span>
+    <div class="wrap hz-inner">
+     <div class="hz-media">
+      <div class="hz-main" data-depth="-0.08">
+       <div class="ph r-45 shape-arch tone-gold">
+        <img srcset="assets/cd0e9ce6d360b9172f06e2342380ac0b-480.jpg 480w, assets/cd0e9ce6d360b9172f06e2342380ac0b-800.jpg 800w, assets/cd0e9ce6d360b9172f06e2342380ac0b.jpg 1324w" sizes="(max-width: 640px) 132vw, (max-width: 980px) 116vw, 68vw" src="assets/cd0e9ce6d360b9172f06e2342380ac0b.jpg" width="1324" height="878" alt="Bride and groom in rose garlands, foreheads together and hands joined" loading="lazy" decoding="async">
+       </div>
+      </div>
+      <div class="hz-second" data-depth="0.22">
+       <div class="ph r-11 tone-marigold">
+        <img srcset="assets/b3b20fd31e196cf5c164d9d23e6c9240-480.jpg 480w, assets/b3b20fd31e196cf5c164d9d23e6c9240-800.jpg 800w, assets/b3b20fd31e196cf5c164d9d23e6c9240.jpg 1324w" sizes="(max-width: 640px) 55vw, (max-width: 980px) 46vw, 28vw" src="assets/b3b20fd31e196cf5c164d9d23e6c9240.jpg" style="object-position:55% 50%" width="1324" height="878" alt="Two mehendi-covered hands joined, with red and gold bangles" loading="lazy" decoding="async">
+       </div>
+      </div>
+      <a href="#enquire" class="hz-badge" data-service="Wedding Photography" aria-label="Book a wedding shoot">
+       <svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><defs><path id="hzb0" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"></path></defs><text><textPath href="#hzb0">BOOK THIS SHOOT · BOOK THIS SHOOT ·</textPath></text></svg>
+       <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+      </a>
+     </div>
+     <div class="hz-copy" data-depth="0.1">
+      <p class="eyebrow"><b>02</b> Wedding Photography</p>
+      <h3 class="display hz-h">Your day,<span class="serif-i red-ink">told whole.</span></h3>
+      <p class="hz-text">From the first splash of haldi to the quiet of the vidaai, we follow your wedding as one story — the rituals, the portraits and every unplanned moment in between.</p>
+      <ul class="hz-moments" aria-label="Moments we look for">
+       <li>Haldi &amp; mehendi</li><li>Pheras &amp; varmala</li><li>Vidaai</li>
+      </ul>
+      <div class="hz-cta">
+       <a href="#enquire" class="btn btn-red" data-service="Wedding Photography">Enquire about wedding
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+       </a>
+       <a href="#work" class="btn btn-ghost" data-show-cat="Wedding">See wedding work</a>
+      </div>
+     </div>
+    </div>
+   </article>
+   <article class="hz-slide" aria-roledescription="slide" aria-label="3 of 5: Pre-Wedding Photoshoot">
+    <span class="hz-num" data-depth="0.45" aria-hidden="true">03</span>
+    <span class="hz-word" data-depth="0.3" aria-hidden="true">BEFORE</span>
+    <div class="wrap hz-inner">
+     <div class="hz-media">
+      <div class="hz-main" data-depth="-0.08">
+       <div class="ph r-45 shape-leaf tone-dusk">
+        <img srcset="assets/c5b55b721352cb680270cd6773bb027e-480.jpg 480w, assets/c5b55b721352cb680270cd6773bb027e-800.jpg 800w, assets/c5b55b721352cb680270cd6773bb027e.jpg 1324w" sizes="(max-width: 640px) 132vw, (max-width: 980px) 116vw, 62vw" src="assets/c5b55b721352cb680270cd6773bb027e.jpg" width="1324" height="878" alt="Couple sitting close in the sunlit archway of an old stone building" loading="lazy" decoding="async">
+       </div>
+      </div>
+      <div class="hz-second" data-depth="0.22">
+       <div class="ph r-11 tone-rose">
+        <img srcset="assets/76aded4c01ec3b89498538e44a498834-480.jpg 480w, assets/76aded4c01ec3b89498538e44a498834-800.jpg 800w, assets/76aded4c01ec3b89498538e44a498834.jpg 1324w" sizes="(max-width: 640px) 55vw, (max-width: 980px) 46vw, 25vw" src="assets/76aded4c01ec3b89498538e44a498834.jpg" style="object-position:92% 60%" width="1324" height="878" alt="Man on one knee proposing on a hilltop as the woman smiles" loading="lazy" decoding="async">
+       </div>
+      </div>
+      <a href="#enquire" class="hz-badge" data-service="Pre-Wedding Photoshoot" aria-label="Book a pre-wedding shoot">
+       <svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><defs><path id="hzb1" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"></path></defs><text><textPath href="#hzb1">BOOK THIS SHOOT · BOOK THIS SHOOT ·</textPath></text></svg>
+       <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+      </a>
+     </div>
+     <div class="hz-copy" data-depth="0.1">
+      <p class="eyebrow"><b>03</b> Pre-Wedding Photoshoot</p>
+      <h3 class="display hz-h">Before the<span class="serif-i red-ink">big day.</span></h3>
+      <p class="hz-text">A relaxed, location-led shoot that’s all about the two of you — the way you laugh, the places that mean something, and a first chance to feel at ease in front of the camera.</p>
+      <ul class="hz-moments" aria-label="Moments we look for">
+       <li>Your favourite places</li><li>Golden-hour light</li><li>Save-the-date frames</li>
+      </ul>
+      <div class="hz-cta">
+       <a href="#enquire" class="btn btn-red" data-service="Pre-Wedding Photoshoot">Enquire about pre-wedding
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+       </a>
+       <a href="#work" class="btn btn-ghost" data-show-cat="Pre-Wedding">See pre-wedding work</a>
+      </div>
+     </div>
+    </div>
+   </article>
+   <article class="hz-slide flip" aria-roledescription="slide" aria-label="4 of 5: Couple Photoshoot">
+    <span class="hz-num" data-depth="0.45" aria-hidden="true">04</span>
+    <span class="hz-word" data-depth="0.3" aria-hidden="true">TOGETHER</span>
+    <div class="wrap hz-inner">
+     <div class="hz-media">
+      <div class="hz-main" data-depth="-0.08">
+       <div class="ph r-45 shape-cut tone-ember">
+        <img srcset="assets/151479fcdace8f1aef8625b115b69d95-480.jpg 480w, assets/151479fcdace8f1aef8625b115b69d95-800.jpg 800w, assets/151479fcdace8f1aef8625b115b69d95.jpg 1324w" sizes="(max-width: 640px) 133vw, (max-width: 980px) 117vw, 69vw" src="assets/151479fcdace8f1aef8625b115b69d95.jpg" width="1324" height="870" alt="Man kissing a woman’s forehead as her red dupatta flies in the wind" loading="lazy" decoding="async">
+       </div>
+      </div>
+      <div class="hz-second" data-depth="0.22">
+       <div class="ph r-11 tone-rose">
+        <img srcset="assets/62e3e08f76bbcf3aa81c53668b18f980-480.jpg 480w, assets/62e3e08f76bbcf3aa81c53668b18f980-800.jpg 800w, assets/62e3e08f76bbcf3aa81c53668b18f980.jpg 1324w" sizes="(max-width: 640px) 55vw, (max-width: 980px) 46vw, 28vw" src="assets/62e3e08f76bbcf3aa81c53668b18f980.jpg" style="object-position:50% 45%" width="1324" height="878" alt="Couple holding hands, her fingers covered in mehendi" loading="lazy" decoding="async">
+       </div>
+      </div>
+      <a href="#enquire" class="hz-badge" data-service="Couple Photoshoot" aria-label="Book a couple shoot">
+       <svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><defs><path id="hzb2" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"></path></defs><text><textPath href="#hzb2">BOOK THIS SHOOT · BOOK THIS SHOOT ·</textPath></text></svg>
+       <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+      </a>
+     </div>
+     <div class="hz-copy" data-depth="0.1">
+      <p class="eyebrow"><b>04</b> Couple Photoshoot</p>
+      <h3 class="display hz-h">Just the<span class="serif-i red-ink">two of you.</span></h3>
+      <p class="hz-text">Anniversaries, proposals or simply because — unhurried portraits of how you are together, guided gently so nothing ever feels posed.</p>
+      <ul class="hz-moments" aria-label="Moments we look for">
+       <li>Anniversaries</li><li>Proposals</li><li>Studio or outdoors</li>
+      </ul>
+      <div class="hz-cta">
+       <a href="#enquire" class="btn btn-red" data-service="Couple Photoshoot">Enquire about couple
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+       </a>
+       <a href="#work" class="btn btn-ghost" data-show-cat="Couple">See couple work</a>
+      </div>
+     </div>
+    </div>
+   </article>
+   <article class="hz-slide" aria-roledescription="slide" aria-label="5 of 5: Corporate Photography">
+    <span class="hz-num" data-depth="0.45" aria-hidden="true">05</span>
+    <span class="hz-word" data-depth="0.3" aria-hidden="true">BRAND</span>
+    <div class="wrap hz-inner">
+     <div class="hz-media">
+      <div class="hz-main" data-depth="-0.08">
+       <div class="ph r-45 shape-soft tone-teal">
+        <img src="assets/8c7a9b49dc42b358b61114da195e679c.jpg" width="435" height="544" alt="Smiling woman in glasses and a cream blazer in a bright office" loading="lazy" decoding="async">
+       </div>
+      </div>
+      <div class="hz-second" data-depth="0.22">
+       <div class="ph r-11 tone-ivory">
+        <img srcset="assets/f55904bc4aab9227455a500a9709f3bb-480.jpg 480w, assets/f55904bc4aab9227455a500a9709f3bb-800.jpg 800w, assets/f55904bc4aab9227455a500a9709f3bb.jpg 1324w" sizes="(max-width: 640px) 55vw, (max-width: 980px) 46vw, 25vw" src="assets/f55904bc4aab9227455a500a9709f3bb.jpg" style="object-position:42% 60%" width="1324" height="878" alt="Four colleagues smiling around a laptop in an office" loading="lazy" decoding="async">
+       </div>
+      </div>
+      <a href="#enquire" class="hz-badge" data-service="Corporate Photography" aria-label="Book a corporate shoot">
+       <svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><defs><path id="hzb3" d="M50,50 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"></path></defs><text><textPath href="#hzb3">BOOK THIS SHOOT · BOOK THIS SHOOT ·</textPath></text></svg>
+       <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+      </a>
+     </div>
+     <div class="hz-copy" data-depth="0.1">
+      <p class="eyebrow"><b>05</b> Corporate Photography</p>
+      <h3 class="display hz-h">Portraits that<span class="serif-i red-ink">mean business.</span></h3>
+      <p class="hz-text">Headshots, team portraits, events and brand imagery for companies that want their people to look as considered as their work.</p>
+      <ul class="hz-moments" aria-label="Moments we look for">
+       <li>Headshots</li><li>Team &amp; office</li><li>Events &amp; conferences</li>
+      </ul>
+      <div class="hz-cta">
+       <a href="#enquire" class="btn btn-red" data-service="Corporate Photography">Enquire about corporate
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+       </a>
+       <a href="#work" class="btn btn-ghost" data-show-cat="Corporate">See corporate work</a>
+      </div>
+     </div>
+    </div>
+   </article>
+   </div>
+  </div>
+  <div class="wrap">
+   <div class="hz-bar">
+    <div class="hz-tabs" role="group" aria-label="Jump to slide">
+      <button type="button" class="hz-tab on" aria-current="true" data-slide="0"><b>01</b>About</button>
+      <button type="button" class="hz-tab" aria-current="false" data-slide="1"><b>02</b>Wedding</button>
+      <button type="button" class="hz-tab" aria-current="false" data-slide="2"><b>03</b>Pre-Wedding</button>
+      <button type="button" class="hz-tab" aria-current="false" data-slide="3"><b>04</b>Couple</button>
+      <button type="button" class="hz-tab" aria-current="false" data-slide="4"><b>05</b>Corporate</button>
+    </div>
+    <span class="hz-prog" aria-hidden="true"><i id="hz-prog"></i></span>
+    <span class="hz-count" aria-live="polite">01 / 05</span>
+    <div class="hz-arrows">
+     <button type="button" class="icon-btn" aria-label="Previous slide" data-act="hzPrev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg></button>
+     <button type="button" class="icon-btn" aria-label="Next slide" data-act="hzNext"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>
+    </div>
+   </div>
+  </div>
+ </div>
+</section>
+<!-- ================= SERVICES ================= -->
+<section class="services" id="services" aria-labelledby="svc-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="left">
+        <p class="eyebrow"><b>02</b> Our services</p>
+        <h2 class="display h2" id="svc-h">Stories we’re<br>trusted to <span class="serif-i red-ink" style="text-transform: none">tell.</span></h2>
+      </div>
+      <p class="lead">Seven ways we work — each with its own pace, light and mood. Pick one to see how we shoot it.</p>
+    </div>
+    <div class="svc-grid">
+      <ul class="svc-list">
+          <li>
+            <a href="Wedding.html" class="svc-row is-active" data-shape="shape-arch" data-alt="Wedding ceremony under a flower-covered mandap with family seated around" aria-label="Wedding Photography — view this service">
+              <span class="svc-num">01</span>
+              <span class="svc-thumb ph r-11 tone-gold" aria-hidden="true">
+                <img srcset="assets/560305d38da43c3723c2ef8e3c1f3c10-480.jpg 480w, assets/560305d38da43c3723c2ef8e3c1f3c10-800.jpg 800w, assets/560305d38da43c3723c2ef8e3c1f3c10.jpg 1324w" sizes="(max-width: 640px) 46vw, (max-width: 980px) 19vw, 19vw" src="assets/560305d38da43c3723c2ef8e3c1f3c10.jpg" style="object-position:50% 60%" width="1324" height="878" alt="" loading="lazy" decoding="async">
+              </span>
+              <span class="svc-body">
+                <span class="svc-title">Wedding Photography</span>
+                <span class="svc-desc">Full-day storytelling across every ritual — haldi to vidaai — with portraits and the in-between moments.</span>
+              </span>
+              <span class="svc-go">View<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></i></span>
+            </a>
+          </li>
+          <li>
+            <a href="PreWedding.html" class="svc-row" data-shape="shape-leaf" data-alt="Couple walking arm in arm past a white heritage building" aria-label="Pre-Wedding Photoshoot — view this service">
+              <span class="svc-num">02</span>
+              <span class="svc-thumb ph r-11 tone-dusk" aria-hidden="true">
+                <img srcset="assets/548f0fb2fc6eac94fac8d1cec4271073-480.jpg 480w, assets/548f0fb2fc6eac94fac8d1cec4271073-800.jpg 800w, assets/548f0fb2fc6eac94fac8d1cec4271073.jpg 1324w" sizes="(max-width: 640px) 46vw, (max-width: 980px) 19vw, 19vw" src="assets/548f0fb2fc6eac94fac8d1cec4271073.jpg" style="object-position:80% 60%" width="1324" height="880" alt="" loading="lazy" decoding="async">
+              </span>
+              <span class="svc-body">
+                <span class="svc-title">Pre-Wedding Photoshoot</span>
+                <span class="svc-desc">A relaxed, location-led session that tells the story of the two of you before the big day.</span>
+              </span>
+              <span class="svc-go">View<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></i></span>
+            </a>
+          </li>
+          <li>
+            <a href="Engagement.html" class="svc-row" data-shape="shape-soft" data-alt="Couple holding up two engagement rings" aria-label="Engagement Photography — view this service">
+              <span class="svc-num">03</span>
+              <span class="svc-thumb ph r-11 tone-rose" aria-hidden="true">
+                <img srcset="assets/319f73f939a63b3171c1b78cb18a0239-480.jpg 480w, assets/319f73f939a63b3171c1b78cb18a0239-800.jpg 800w, assets/319f73f939a63b3171c1b78cb18a0239.jpg 1324w" sizes="(max-width: 640px) 46vw, (max-width: 980px) 19vw, 19vw" src="assets/319f73f939a63b3171c1b78cb18a0239.jpg" style="object-position:50% 80%" width="1324" height="878" alt="" loading="lazy" decoding="async">
+              </span>
+              <span class="svc-body">
+                <span class="svc-title">Engagement Photography</span>
+                <span class="svc-desc">The rings, the families, the nerves and the joy — covered with an editorial eye.</span>
+              </span>
+              <span class="svc-go">View<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></i></span>
+            </a>
+          </li>
+          <li>
+            <a href="Couple.html" class="svc-row" data-shape="shape-cut" data-alt="Couple forehead to forehead under a pink dusk sky, her red gown flying" aria-label="Couple Photoshoot — view this service">
+              <span class="svc-num">04</span>
+              <span class="svc-thumb ph r-11 tone-ember" aria-hidden="true">
+                <img srcset="assets/5458f2c37295b9cac734cf582eef2945-480.jpg 480w, assets/5458f2c37295b9cac734cf582eef2945-800.jpg 800w, assets/5458f2c37295b9cac734cf582eef2945.jpg 1324w" sizes="(max-width: 640px) 46vw, (max-width: 980px) 19vw, 19vw" src="assets/5458f2c37295b9cac734cf582eef2945.jpg" style="object-position:55% 50%" width="1324" height="880" alt="" loading="lazy" decoding="async">
+              </span>
+              <span class="svc-body">
+                <span class="svc-title">Couple Photoshoot</span>
+                <span class="svc-desc">Anniversaries, proposals or just because — unhurried portraits of the way you are together.</span>
+              </span>
+              <span class="svc-go">View<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></i></span>
+            </a>
+          </li>
+          <li>
+            <a href="Maternity.html" class="svc-row" data-shape="shape-arch" data-alt="Expecting mother in a cream saree beside white blossom" aria-label="Maternity &amp; Pregnancy Photoshoot — view this service">
+              <span class="svc-num">05</span>
+              <span class="svc-thumb ph r-11 tone-ivory" aria-hidden="true">
+                <img srcset="assets/190e5a7fc7da9eb1b0fc3aac6fb9ee0f-480.jpg 480w, assets/190e5a7fc7da9eb1b0fc3aac6fb9ee0f.jpg 674w" sizes="(max-width: 640px) 30vw, (max-width: 980px) 13vw, 13vw" src="assets/190e5a7fc7da9eb1b0fc3aac6fb9ee0f.jpg" style="object-position:40% 60%" width="674" height="910" alt="" loading="lazy" decoding="async">
+              </span>
+              <span class="svc-body">
+                <span class="svc-title">Maternity &amp; Pregnancy Photoshoot</span>
+                <span class="svc-desc">Gentle, light-filled portraits celebrating the wait — in studio, at home or outdoors.</span>
+              </span>
+              <span class="svc-go">View<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></i></span>
+            </a>
+          </li>
+          <li>
+            <a href="Birthday.html" class="svc-row" data-shape="shape-pill" data-alt="Lit candles on a chocolate birthday cake" aria-label="Birthday Photography — view this service">
+              <span class="svc-num">06</span>
+              <span class="svc-thumb ph r-11 tone-marigold" aria-hidden="true">
+                <img srcset="assets/72fcec21f458b6acd270680212766be8-480.jpg 480w, assets/72fcec21f458b6acd270680212766be8-800.jpg 800w, assets/72fcec21f458b6acd270680212766be8.jpg 1324w" sizes="(max-width: 640px) 46vw, (max-width: 980px) 19vw, 19vw" src="assets/72fcec21f458b6acd270680212766be8.jpg" style="object-position:50% 60%" width="1324" height="878" alt="" loading="lazy" decoding="async">
+              </span>
+              <span class="svc-body">
+                <span class="svc-title">Birthday Photography</span>
+                <span class="svc-desc">From first birthdays to milestone celebrations — candid, colourful and full of family.</span>
+              </span>
+              <span class="svc-go">View<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></i></span>
+            </a>
+          </li>
+          <li>
+            <a href="Corporate.html" class="svc-row" data-shape="shape-soft" data-alt="Woman in a cream blazer seated at an office desk with a laptop" aria-label="Corporate Photography — view this service">
+              <span class="svc-num">07</span>
+              <span class="svc-thumb ph r-11 tone-teal" aria-hidden="true">
+                <img srcset="assets/dbe038c9acc95c64dddad3ae00641bad-480.jpg 480w, assets/dbe038c9acc95c64dddad3ae00641bad-800.jpg 800w, assets/dbe038c9acc95c64dddad3ae00641bad.jpg 1324w" sizes="(max-width: 640px) 46vw, (max-width: 980px) 19vw, 19vw" src="assets/dbe038c9acc95c64dddad3ae00641bad.jpg" style="object-position:51% 50%" width="1324" height="878" alt="" loading="lazy" decoding="async">
+              </span>
+              <span class="svc-body">
+                <span class="svc-title">Corporate Photography</span>
+                <span class="svc-desc">Headshots, team portraits, events and brand imagery as considered as your business.</span>
+              </span>
+              <span class="svc-go">View<i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></i></span>
+            </a>
+          </li>
+      </ul>
+      <div class="svc-stage" aria-live="polite">
+        <div class="svc-preview">
+          <div class="ph r-45 shape-arch tone-gold">
+            <img srcset="assets/560305d38da43c3723c2ef8e3c1f3c10-480.jpg 480w, assets/560305d38da43c3723c2ef8e3c1f3c10-800.jpg 800w, assets/560305d38da43c3723c2ef8e3c1f3c10.jpg 1324w" sizes="62vw" src="assets/560305d38da43c3723c2ef8e3c1f3c10.jpg" style="object-position:50% 60%" width="1324" height="878" alt="Wedding ceremony under a flower-covered mandap with family seated around" loading="lazy" decoding="async">
+          </div>
+          <div class="lens" aria-hidden="true"><div class="lens-ring"></div><div class="lens-glass"></div></div>
+        </div>
+        <div class="svc-meta">
+          <span class="big" aria-hidden="true">01</span>
+          <a href="#enquire" class="btn btn-red" data-service="Wedding Photography">Enquire now
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- ================= WORK ================= -->
+<section class="work" id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="left">
+        <p class="eyebrow"><b>03</b> Our work</p>
+        <h2 class="display h2" id="work-h">Frames that <span class="serif-i red-ink" style="text-transform: none">stay with you.</span></h2>
+      </div>
+      <p class="lead">A selection across every kind of shoot we do. Tap any photograph to view it full screen.</p>
+    </div>
+    <div class="chips" role="group" aria-label="Filter portfolio by category">
+        <button type="button" class="chip on" aria-pressed="true" data-cat="All">All <small>16</small></button>
+        <button type="button" class="chip" aria-pressed="false" data-cat="Wedding">Wedding <small>4</small></button>
+        <button type="button" class="chip" aria-pressed="false" data-cat="Pre-Wedding">Pre-Wedding <small>2</small></button>
+        <button type="button" class="chip" aria-pressed="false" data-cat="Engagement">Engagement <small>2</small></button>
+        <button type="button" class="chip" aria-pressed="false" data-cat="Couple">Couple <small>2</small></button>
+        <button type="button" class="chip" aria-pressed="false" data-cat="Maternity">Maternity <small>2</small></button>
+        <button type="button" class="chip" aria-pressed="false" data-cat="Birthday">Birthday <small>2</small></button>
+        <button type="button" class="chip" aria-pressed="false" data-cat="Corporate">Corporate <small>2</small></button>
+    </div>
+    <div class="masonry" aria-live="polite">
+        <button type="button" class="tile" data-photo="0" aria-label="View full screen: Varmala at golden hour (Wedding)">
+          <span class="ph r-45 tone-gold" style="display: block">
+            <img srcset="assets/cd0e9ce6d360b9172f06e2342380ac0b-480.jpg 480w, assets/cd0e9ce6d360b9172f06e2342380ac0b-800.jpg 800w, assets/cd0e9ce6d360b9172f06e2342380ac0b.jpg 1324w" sizes="(max-width: 640px) 165vw, (max-width: 980px) 85vw, 85vw" src="assets/cd0e9ce6d360b9172f06e2342380ac0b.jpg" style="object-position:52% 50%" width="1324" height="878" alt="Bride and groom in rose garlands, foreheads together and hands joined" loading="lazy" decoding="async">
+            <span class="ph-label"><span class="ph-tag">Wedding</span><span class="ph-cap">Varmala at golden hour</span></span>
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"></path></svg></span>
+          </span>
+        </button>
+        <button type="button" class="tile" data-photo="1" aria-label="View full screen: Fort ramparts at dusk (Pre-Wedding)">
+          <span class="ph r-32 tone-dusk" style="display: block">
+            <img srcset="assets/548f0fb2fc6eac94fac8d1cec4271073-480.jpg 480w, assets/548f0fb2fc6eac94fac8d1cec4271073-800.jpg 800w, assets/548f0fb2fc6eac94fac8d1cec4271073.jpg 1324w" sizes="(max-width: 640px) 88vw, (max-width: 980px) 45vw, 46vw" src="assets/548f0fb2fc6eac94fac8d1cec4271073.jpg" style="object-position:60% 60%" width="1324" height="880" alt="Couple walking arm in arm past a white heritage building" loading="lazy" decoding="async">
+            <span class="ph-label"><span class="ph-tag">Pre-Wedding</span><span class="ph-cap">Fort ramparts at dusk</span></span>
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"></path></svg></span>
+          </span>
+        </button>
+        <button type="button" class="tile" data-photo="2" aria-label="View full screen: Window-light maternity portrait (Maternity)">
+          <span class="ph r-34 tone-ivory" style="display: block">
+            <img srcset="assets/b8e183daa8d68176dda19a9976603d3b-480.jpg 480w, assets/b8e183daa8d68176dda19a9976603d3b.jpg 672w" sizes="(max-width: 640px) 88vw, (max-width: 980px) 45vw, 45vw" src="assets/b8e183daa8d68176dda19a9976603d3b.jpg" style="object-position:50% 60%" width="672" height="910" alt="Expecting mother in a cream saree resting her eyes under a tree" loading="lazy" decoding="async">
+            <span class="ph-label"><span class="ph-tag">Maternity</span><span class="ph-cap">Window-light maternity portrait</span></span>
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"></path></svg></span>
+          </span>
+        </button>
+        <button type="button" class="tile" data-photo="3" aria-label="View full screen: Bridal portrait in red (Wedding)">
+          <span class="ph r-23 tone-ember" style="display: block">
+            <img srcset="assets/91089ce8145031a47133087360325e84-480.jpg 480w, assets/91089ce8145031a47133087360325e84.jpg 604w" sizes="(max-width: 640px) 88vw, (max-width: 980px) 45vw, 45vw" src="assets/91089ce8145031a47133087360325e84.jpg" style="object-position:50% 40%" width="604" height="910" alt="Smiling bride in a red veil and gold jewellery, looking down" loading="lazy" decoding="async">
+            <span class="ph-label"><span class="ph-tag">Wedding</span><span class="ph-cap">Bridal portrait in red</span></span>
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"></path></svg></span>
+          </span>
+        </button>
+        <button type="button" class="tile" data-photo="4" aria-label="View full screen: Ring ceremony close-up (Engagement)">
+          <span class="ph r-11 tone-rose" style="display: block">
+            <img srcset="assets/319f73f939a63b3171c1b78cb18a0239-480.jpg 480w, assets/319f73f939a63b3171c1b78cb18a0239-800.jpg 800w, assets/319f73f939a63b3171c1b78cb18a0239.jpg 1324w" sizes="(max-width: 640px) 132vw, (max-width: 980px) 68vw, 68vw" src="assets/319f73f939a63b3171c1b78cb18a0239.jpg" style="object-position:55% 90%" width="1324" height="878" alt="Couple holding up two engagement rings" loading="lazy" decoding="async">
+            <span class="ph-label"><span class="ph-tag">Engagement</span><span class="ph-cap">Ring ceremony close-up</span></span>
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"></path></svg></span>
+          </span>
+        </button>
+        <button type="button" class="tile" data-photo="5" aria-label="View full screen: Executive headshot (Corporate)">
+          <span class="ph r-45 tone-teal" style="display: block">
+            <img src="assets/8c7a9b49dc42b358b61114da195e679c.jpg" style="object-position:60% 30%" width="435" height="544" alt="Smiling woman in glasses and a cream blazer in a bright office" loading="lazy" decoding="async">
+            <span class="ph-label"><span class="ph-tag">Corporate</span><span class="ph-cap">Executive headshot</span></span>
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"></path></svg></span>
+          </span>
+        </button>
+        <button type="button" class="tile" data-photo="6" aria-label="View full screen: First birthday, cake moment (Birthday)">
+          <span class="ph r-11 tone-marigold" style="display: block">
+            <img srcset="assets/d4a3c879956e7f5831123c8778d186c0-480.jpg 480w, assets/d4a3c879956e7f5831123c8778d186c0-800.jpg 800w, assets/d4a3c879956e7f5831123c8778d186c0.jpg 1324w" sizes="(max-width: 640px) 132vw, (max-width: 980px) 68vw, 68vw" src="assets/d4a3c879956e7f5831123c8778d186c0.jpg" style="object-position:48% 50%" width="1324" height="878" alt="Birthday cake with cream icing and pink flowers" loading="lazy" decoding="async">
+            <span class="ph-label"><span class="ph-tag">Birthday</span><span class="ph-cap">First birthday, cake moment</span></span>
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"></path></svg></span>
+          </span>
+        </button>
+        <button type="button" class="tile" data-photo="7" aria-label="View full screen: Sunrise on the beach (Couple)">
+          <span class="ph r-34 tone-rose" style="display: block">
+            <img srcset="assets/d22da98e0ddfbb77470fe60132086f2d-480.jpg 480w, assets/d22da98e0ddfbb77470fe60132086f2d-800.jpg 800w, assets/d22da98e0ddfbb77470fe60132086f2d.jpg 1324w" sizes="(max-width: 640px) 176vw, (max-width: 980px) 91vw, 91vw" src="assets/d22da98e0ddfbb77470fe60132086f2d.jpg" style="object-position:72% 60%" width="1324" height="878" alt="Couple standing in a painted fishing boat on a palm-lined beach" loading="lazy" decoding="async">
+            <span class="ph-label"><span class="ph-tag">Couple</span><span class="ph-cap">Sunrise on the beach</span></span>
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"></path></svg></span>
+          </span>
+        </button>
+        <button type="button" class="tile" data-photo="8" aria-label="View full screen: Pheras under marigold mandap (Wedding)">
+          <span class="ph r-32 tone-marigold" style="display: block">
+            <img srcset="assets/ca8bf6c5b3a2741555b0d23824f71e9d-480.jpg 480w, assets/ca8bf6c5b3a2741555b0d23824f71e9d-800.jpg 800w, assets/ca8bf6c5b3a2741555b0d23824f71e9d.jpg 1290w" sizes="(max-width: 640px) 88vw, (max-width: 980px) 45vw, 45vw" src="assets/ca8bf6c5b3a2741555b0d23824f71e9d.jpg" style="object-position:50% 40%" width="1290" height="910" alt="Laughing bride in yellow pouring rice over the groom under flower garlands" loading="lazy" decoding="async">
+            <span class="ph-label"><span class="ph-tag">Wedding</span><span class="ph-cap">Pheras under marigold mandap</span></span>
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"></path></svg></span>
+          </span>
+        </button>
+        <button type="button" class="tile" data-photo="9" aria-label="View full screen: City lights, after dark (Pre-Wedding)">
+          <span class="ph r-45 tone-ember" style="display: block">
+            <img srcset="assets/db812cc7a83a65fed8b62cc55d8742a8-480.jpg 480w, assets/db812cc7a83a65fed8b62cc55d8742a8.jpg 602w" sizes="(max-width: 640px) 88vw, (max-width: 980px) 45vw, 45vw" src="assets/db812cc7a83a65fed8b62cc55d8742a8.jpg" style="object-position:50% 60%" width="602" height="910" alt="Bride in red leaning on the groom under a canopy of golden lights" loading="lazy" decoding="async">
+            <span class="ph-label"><span class="ph-tag">Pre-Wedding</span><span class="ph-cap">City lights, after dark</span></span>
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"></path></svg></span>
+          </span>
+        </button>
+        <button type="button" class="tile" data-photo="10" aria-label="View full screen: Both families, one frame (Engagement)">
+          <span class="ph r-32 tone-gold" style="display: block">
+            <img srcset="assets/560305d38da43c3723c2ef8e3c1f3c10-480.jpg 480w, assets/560305d38da43c3723c2ef8e3c1f3c10-800.jpg 800w, assets/560305d38da43c3723c2ef8e3c1f3c10.jpg 1324w" sizes="(max-width: 640px) 89vw, (max-width: 980px) 46vw, 46vw" src="assets/560305d38da43c3723c2ef8e3c1f3c10.jpg" style="object-position:50% 60%" width="1324" height="878" alt="Wedding ceremony under a flower-covered mandap with family seated around" loading="lazy" decoding="async">
+            <span class="ph-label"><span class="ph-tag">Engagement</span><span class="ph-cap">Both families, one frame</span></span>
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"></path></svg></span>
+          </span>
+        </button>
+        <button type="button" class="tile" data-photo="11" aria-label="View full screen: Outdoor maternity, flowing gown (Maternity)">
+          <span class="ph r-45 tone-dusk" style="display: block">
+            <img srcset="assets/f58eaf65d63e8bf89ee8cfe211328b3a-480.jpg 480w, assets/f58eaf65d63e8bf89ee8cfe211328b3a.jpg 602w" sizes="(max-width: 640px) 88vw, (max-width: 980px) 45vw, 45vw" src="assets/f58eaf65d63e8bf89ee8cfe211328b3a.jpg" style="object-position:50% 20%" width="602" height="910" alt="Expecting mother in a teal gown beside pink bougainvillea" loading="lazy" decoding="async">
+            <span class="ph-label"><span class="ph-tag">Maternity</span><span class="ph-cap">Outdoor maternity, flowing gown</span></span>
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"></path></svg></span>
+          </span>
+        </button>
+        <button type="button" class="tile" data-photo="12" aria-label="View full screen: Conference keynote (Corporate)">
+          <span class="ph r-32 tone-teal" style="display: block">
+            <img srcset="assets/6d26c81d6122fc744ab3cf1993fbd3f1-480.jpg 480w, assets/6d26c81d6122fc744ab3cf1993fbd3f1-800.jpg 800w, assets/6d26c81d6122fc744ab3cf1993fbd3f1.jpg 1324w" sizes="(max-width: 640px) 89vw, (max-width: 980px) 46vw, 46vw" src="assets/6d26c81d6122fc744ab3cf1993fbd3f1.jpg" style="object-position:60% 50%" width="1324" height="878" alt="Speaker with a microphone addressing a full auditorium" loading="lazy" decoding="async">
+            <span class="ph-label"><span class="ph-tag">Corporate</span><span class="ph-cap">Conference keynote</span></span>
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"></path></svg></span>
+          </span>
+        </button>
+        <button type="button" class="tile" data-photo="13" aria-label="View full screen: Anniversary portrait, studio (Couple)">
+          <span class="ph r-45 tone-ember" style="display: block">
+            <img srcset="assets/151479fcdace8f1aef8625b115b69d95-480.jpg 480w, assets/151479fcdace8f1aef8625b115b69d95-800.jpg 800w, assets/151479fcdace8f1aef8625b115b69d95.jpg 1324w" sizes="(max-width: 640px) 167vw, (max-width: 980px) 86vw, 86vw" src="assets/151479fcdace8f1aef8625b115b69d95.jpg" style="object-position:18% 50%" width="1324" height="870" alt="Man kissing a woman’s forehead as her red dupatta flies in the wind" loading="lazy" decoding="async">
+            <span class="ph-label"><span class="ph-tag">Couple</span><span class="ph-cap">Anniversary portrait, studio</span></span>
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"></path></svg></span>
+          </span>
+        </button>
+        <button type="button" class="tile" data-photo="14" aria-label="View full screen: Three generations, one cake (Birthday)">
+          <span class="ph r-32 tone-gold" style="display: block">
+            <img srcset="assets/72fcec21f458b6acd270680212766be8-480.jpg 480w, assets/72fcec21f458b6acd270680212766be8-800.jpg 800w, assets/72fcec21f458b6acd270680212766be8.jpg 1324w" sizes="(max-width: 640px) 89vw, (max-width: 980px) 46vw, 46vw" src="assets/72fcec21f458b6acd270680212766be8.jpg" style="object-position:50% 60%" width="1324" height="878" alt="Lit candles on a chocolate birthday cake" loading="lazy" decoding="async">
+            <span class="ph-label"><span class="ph-tag">Birthday</span><span class="ph-cap">Three generations, one cake</span></span>
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"></path></svg></span>
+          </span>
+        </button>
+        <button type="button" class="tile" data-photo="15" aria-label="View full screen: Vidaai — the last look back (Wedding)">
+          <span class="ph r-45 tone-dusk" style="display: block">
+            <img srcset="assets/6b00aef336d8cef53bf05e96bdedafcf-480.jpg 480w, assets/6b00aef336d8cef53bf05e96bdedafcf-800.jpg 800w, assets/6b00aef336d8cef53bf05e96bdedafcf.jpg 1324w" sizes="(max-width: 640px) 165vw, (max-width: 980px) 85vw, 85vw" src="assets/6b00aef336d8cef53bf05e96bdedafcf.jpg" style="object-position:88% 50%" width="1324" height="878" alt="Bride in deep red putting on her earrings, seen in a mirror" loading="lazy" decoding="async">
+            <span class="ph-label"><span class="ph-tag">Wedding</span><span class="ph-cap">Vidaai — the last look back</span></span>
+            <span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7"></path></svg></span>
+          </span>
+        </button>
+    </div>
+    <div class="work-foot">
+      <a href="Work.html" class="btn btn-ghost">See the full gallery
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+      </a>
+    </div>
+  </div>
+  <div data-if="lbOpen" hidden class="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
+      <button type="button" class="icon-btn lb-close" aria-label="Close viewer" data-act="lbClose">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+      </button>
+      <div class="lb-stage">
+        <button type="button" class="icon-btn" aria-label="Previous photo" data-act="lbPrev">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>
+        </button>
+        <div class="lb-frame" style="--ar: 0.8">
+          <div class="ph r-45 tone-gold">
+            <img sizes="(max-width: 640px) 100vw, 1200px" alt="" decoding="async">
+          </div>
+        </div>
+        <button type="button" class="icon-btn" aria-label="Next photo" data-act="lbNext">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+        </button>
+      </div>
+      <div class="lb-cap">
+        <span class="eyebrow"><b></b></span>
+        <span class="serif-i"></span>
+        <span class="lb-count"></span>
+      </div>
+      <div class="lb-nav-m">
+        <button type="button" class="icon-btn" aria-label="Previous photo" data-act="lbPrev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg></button>
+        <button type="button" class="icon-btn" aria-label="Next photo" data-act="lbNext"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>
+      </div>
+    </div>
+</section>
+<!-- ================= PROCESS (SEO-rich intro + steps) ================= -->
+<section class="process" id="process" aria-labelledby="pr-h">
+  <svg class="deco pr-aperture" viewBox="0 0 200 200" aria-hidden="true"><g class="spin-slow"><circle cx="100" cy="100" r="96"></circle><circle cx="100" cy="100" r="88" stroke-width="6" stroke-dasharray="1 5" opacity=".6"></circle><circle cx="100" cy="100" r="74"></circle><path d="M100.0 70.0L173.0 112.1M126.0 85.0L126.0 169.3M126.0 115.0L53.0 157.1M100.0 130.0L27.0 87.9M74.0 115.0L74.0 30.7M74.0 85.0L147.0 42.9"></path></g></svg>
+  <span class="deco-dots pr-dots" aria-hidden="true"></span>
+  <svg class="deco pr-leaf" viewBox="0 0 200 300" aria-hidden="true"><g class="sway"><path d="M100 10C40 70 30 190 100 290C170 190 160 70 100 10Z"></path><path d="M100 14Q96 150 100 288"></path><path d="M100 60Q87 57 74 44M100 68Q113 65 126 52M100 95Q81 92 62 79M100 103Q119 100 138 87M100 130Q78 127 56 114M100 138Q122 135 144 122M100 165Q78 162 56 149M100 173Q122 170 144 157M100 200Q81 197 62 184M100 208Q119 205 138 192M100 235Q85 232 70 219M100 243Q115 240 130 227M100 265Q92 262 84 249M100 273Q108 270 116 257"></path></g></svg>
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="left">
+        <p class="eyebrow"><b>04</b> How we work</p>
+        <h2 class="display h2" id="pr-h">From first hello to <span class="serif-i red-ink" style="text-transform: none">forever frames.</span></h2>
+      </div>
+      <p class="lead">Markography Clicks is a wedding and portrait photography studio based in Mumbai — photographing weddings, pre-wedding shoots, engagements, couples, maternity, birthdays and corporate events across Maharashtra, by day and by night.</p>
+    </div>
+    <ol class="steps">
+        <li class="step">
+          <span class="step-n" aria-hidden="true">01</span>
+          <h3>Enquire</h3>
+          <p>Share your date, venue and the kind of shoot you have in mind through the form or on WhatsApp, and we’ll confirm availability.</p>
+        </li>
+        <li class="step">
+          <span class="step-n" aria-hidden="true">02</span>
+          <h3>Plan together</h3>
+          <p>A call to understand your families, rituals, timeline and the look you love, so we know which moments matter most.</p>
+        </li>
+        <li class="step">
+          <span class="step-n" aria-hidden="true">03</span>
+          <h3>The shoot</h3>
+          <p>We work calmly and quietly, guiding when it helps and stepping back when a moment should simply happen.</p>
+        </li>
+        <li class="step">
+          <span class="step-n" aria-hidden="true">04</span>
+          <h3>Your photographs</h3>
+          <p>Every frame is carefully curated and colour-graded, then delivered as [your delivery format — e.g. online gallery, album] within [X weeks].</p>
+        </li>
+    </ol>
+  </div>
+</section>
+<!-- ================= TESTIMONIALS ================= -->
+<section class="stories" id="stories" aria-labelledby="st-h" aria-roledescription="carousel">
+  <span class="ghost" aria-hidden="true">LOVE</span>
+  <span class="deco-dots st-dots" aria-hidden="true"></span>
+  <svg class="deco st-leaf" viewBox="0 0 200 300" aria-hidden="true"><g class="sway"><path d="M100 10C40 70 30 190 100 290C170 190 160 70 100 10Z"></path><path d="M100 14Q96 150 100 288"></path><path d="M100 60Q87 57 74 44M100 68Q113 65 126 52M100 95Q81 92 62 79M100 103Q119 100 138 87M100 130Q78 127 56 114M100 138Q122 135 144 122M100 165Q78 162 56 149M100 173Q122 170 144 157M100 200Q81 197 62 184M100 208Q119 205 138 192M100 235Q85 232 70 219M100 243Q115 240 130 227"></path></g></svg>
+  <div class="wrap" style="position: relative">
+    <div class="sec-head">
+      <div class="left">
+        <p class="eyebrow"><b>05</b> Testimonials</p>
+        <h2 class="display h2" id="st-h">In their <span class="serif-i red-ink" style="text-transform: none">own words.</span></h2>
+      </div>
+      <p class="ph-note"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v5M12 16.5v.5"></path></svg>Placeholders — add genuine reviews with your clients’ permission</p>
+    </div>
+    <div class="st-viewport">
+      <div class="st-track" style="transform: translateX(0%)">
+          <article class="st-slide" aria-roledescription="slide" aria-label="1 of 3" aria-hidden="false">
+            <div class="st-quote">
+              <svg class="qmark" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><path d="M8 44c0-12 5-22 16-28l3 4c-6 4-9 9-9 14h8v16H8V44zm28 0c0-12 5-22 16-28l3 4c-6 4-9 9-9 14h8v16H36V44z"></path></svg>
+              <blockquote>[Client testimonial — two or three sentences about how the wedding day felt with the team, and how the photographs made them feel afterwards.]</blockquote>
+              <div class="st-who">
+                <span class="avatar"><span class="ph tone-gold" style="display: block"><span class="ph-fill" aria-hidden="true"></span></span></span>
+                <span><b>[Client Name &amp; Partner]</b><span>Wedding Photography · Mumbai</span></span>
+              </div>
+            </div>
+            <div class="st-photo">
+              <div class="ph r-45 tone-gold">
+                <img srcset="assets/b90da90c663f84e202bf6749da6e26ef-480.jpg 480w, assets/b90da90c663f84e202bf6749da6e26ef-800.jpg 800w, assets/b90da90c663f84e202bf6749da6e26ef.jpg 1324w" sizes="(max-width: 640px) 165vw, (max-width: 980px) 79vw, 57vw" src="assets/b90da90c663f84e202bf6749da6e26ef.jpg" width="1324" height="878" alt="Bride and groom in red embracing in a garden" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </article>
+          <article class="st-slide" aria-roledescription="slide" aria-label="2 of 3" aria-hidden="true">
+            <div class="st-quote">
+              <svg class="qmark" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><path d="M8 44c0-12 5-22 16-28l3 4c-6 4-9 9-9 14h8v16H8V44zm28 0c0-12 5-22 16-28l3 4c-6 4-9 9-9 14h8v16H36V44z"></path></svg>
+              <blockquote>[Client testimonial — what the pre-wedding shoot experience was like, how relaxed they felt in front of the camera, and their favourite frame.]</blockquote>
+              <div class="st-who">
+                <span class="avatar"><span class="ph tone-dusk" style="display: block"><span class="ph-fill" aria-hidden="true"></span></span></span>
+                <span><b>[Client Name &amp; Partner]</b><span>Pre-Wedding Photoshoot · [Location]</span></span>
+              </div>
+            </div>
+            <div class="st-photo">
+              <div class="ph r-45 tone-dusk">
+                <img srcset="assets/c5b55b721352cb680270cd6773bb027e-480.jpg 480w, assets/c5b55b721352cb680270cd6773bb027e-800.jpg 800w, assets/c5b55b721352cb680270cd6773bb027e.jpg 1324w" sizes="(max-width: 640px) 165vw, (max-width: 980px) 79vw, 57vw" src="assets/c5b55b721352cb680270cd6773bb027e.jpg" width="1324" height="878" alt="Couple sitting close in the sunlit archway of an old stone building" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </article>
+          <article class="st-slide" aria-roledescription="slide" aria-label="3 of 3" aria-hidden="true">
+            <div class="st-quote">
+              <svg class="qmark" viewBox="0 0 64 64" fill="currentColor" aria-hidden="true"><path d="M8 44c0-12 5-22 16-28l3 4c-6 4-9 9-9 14h8v16H8V44zm28 0c0-12 5-22 16-28l3 4c-6 4-9 9-9 14h8v16H36V44z"></path></svg>
+              <blockquote>[Client testimonial — how the maternity session was handled with care and comfort, and what the photographs mean to their family now.]</blockquote>
+              <div class="st-who">
+                <span class="avatar"><span class="ph tone-ivory" style="display: block"><span class="ph-fill" aria-hidden="true"></span></span></span>
+                <span><b>[Client Name]</b><span>Maternity Photoshoot · Mumbai</span></span>
+              </div>
+            </div>
+            <div class="st-photo">
+              <div class="ph r-45 tone-ivory">
+                <img srcset="assets/190e5a7fc7da9eb1b0fc3aac6fb9ee0f-480.jpg 480w, assets/190e5a7fc7da9eb1b0fc3aac6fb9ee0f.jpg 674w" sizes="(max-width: 640px) 88vw, (max-width: 980px) 42vw, 30vw" src="assets/190e5a7fc7da9eb1b0fc3aac6fb9ee0f.jpg" width="674" height="910" alt="Expecting mother in a cream saree beside white blossom" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </article>
+      </div>
+    </div>
+    <div class="st-controls">
+      <button type="button" class="icon-btn" aria-label="Previous testimonial" data-act="stPrev"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg></button>
+      <button type="button" class="icon-btn" aria-label="Next testimonial" data-act="stNext"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></button>
+      <div class="dots">
+          <button type="button" class="dot on" aria-label="Go to testimonial 1" aria-current="true" data-story="0"><i></i></button>
+          <button type="button" class="dot" aria-label="Go to testimonial 2" aria-current="false" data-story="1"><i></i></button>
+          <button type="button" class="dot" aria-label="Go to testimonial 3" aria-current="false" data-story="2"><i></i></button>
+      </div>
+      <p class="st-count" aria-live="polite"><b>01</b> / 03</p>
+    </div>
+  </div>
+</section>
+<!-- ================= FAQ ================= -->
+<section class="faq" id="faq" aria-labelledby="faq-h">
+  <div class="wrap faq-grid">
+    <div class="faq-head">
+      <p class="eyebrow"><b>06</b> FAQ</p>
+      <h2 class="display h2" id="faq-h">Questions, <span class="serif-i red-ink" style="text-transform: none">answered.</span></h2>
+      <p class="lead">What couples and families usually ask before booking a wedding or portrait photographer in Mumbai. Can’t find yours?</p>
+      <a href="#enquire" class="btn btn-ghost">Ask us directly
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+      </a>
+    </div>
+    <div class="faq-list">
+        <details class="faq-item">
+          <summary><span>How far in advance should we book our wedding photographer?</span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></i></summary>
+          <p>As early as you can once your date is fixed. Wedding season — roughly October to February, plus popular muhurat dates — books up quickly. Pre-wedding, maternity, birthday and portrait sessions usually need just a few weeks’ notice.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span>What does your wedding photography coverage include?</span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></i></summary>
+          <p>Coverage is planned around your functions — haldi, mehendi, sangeet, wedding and reception — and can include candid and traditional photography, couple portraits and family groups. [Add what your packages include: number of photographers, edited photos, albums, films.]</p>
+        </details>
+        <details class="faq-item">
+          <summary><span>Do you travel for destination weddings?</span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></i></summary>
+          <p>[Add your travel policy — e.g. Yes, we photograph weddings across India and abroad; travel and stay are quoted separately.]</p>
+        </details>
+        <details class="faq-item">
+          <summary><span>Do you shoot outdoors in daylight as well as evening events?</span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></i></summary>
+          <p>Yes. We photograph bright daytime ceremonies and outdoor portraits as well as evening functions, receptions and night-time celebrations, adapting our approach to the light.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span>When is the best time for a maternity photoshoot?</span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></i></summary>
+          <p>Most parents-to-be choose between 28 and 34 weeks, when the bump shows beautifully but you’re still comfortable. The shoot can be indoors, at home or outdoors in soft daylight.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span>Where can we do our pre-wedding shoot?</span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></i></summary>
+          <p>Anywhere that means something to you — heritage sites, beaches, hills, city streets or a favourite café. We’ll suggest locations and the best time of day for light, and flag any location that needs a permit.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span>How long does it take to receive our photos?</span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></i></summary>
+          <p>[Add your delivery timeline — e.g. a sneak peek within X days and the complete edited gallery within X weeks.]</p>
+        </details>
+        <details class="faq-item">
+          <summary><span>Do you photograph corporate events and headshots?</span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></i></summary>
+          <p>Yes. Corporate photography covers professional headshots, team portraits, office and brand imagery, conferences and company events.</p>
+        </details>
+        <details class="faq-item">
+          <summary><span>How do we book a date?</span><i aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"></path></svg></i></summary>
+          <p>Send an enquiry with your date and venue. Once we confirm availability and agree on the details, [a booking amount / signed agreement] secures your date.</p>
+        </details>
+    </div>
+  </div>
+</section>
+<!-- ================= ENQUIRY ================= -->
+<section class="enquire" id="enquire" aria-labelledby="enq-h">
+  <svg class="deco eq-film" viewBox="0 0 520 90" aria-hidden="true"><rect x="2" y="2" width="516" height="86" rx="4"></rect><path d="M14 12.5H510M14 77.5H510" stroke-width="9" stroke-dasharray="12 16" stroke-linecap="butt" opacity=".55"></path><rect x="14" y="24" width="114" height="42" rx="2"></rect><rect x="140" y="24" width="114" height="42" rx="2"></rect><rect x="266" y="24" width="114" height="42" rx="2"></rect><rect x="392" y="24" width="114" height="42" rx="2"></rect></svg>
+  <svg class="deco eq-aperture" viewBox="0 0 200 200" aria-hidden="true"><g class="spin-slow"><circle cx="100" cy="100" r="96"></circle><circle cx="100" cy="100" r="74"></circle><path d="M100.0 70.0L173.0 112.1M126.0 85.0L126.0 169.3M126.0 115.0L53.0 157.1M100.0 130.0L27.0 87.9M74.0 115.0L74.0 30.7M74.0 85.0L147.0 42.9"></path></g></svg>
+  <svg class="deco eq-leaves" viewBox="0 0 300 330" aria-hidden="true"><g transform="translate(10 20) rotate(-20 100 150)"><g class="sway"><path d="M100 10C40 70 30 190 100 290C170 190 160 70 100 10Z"></path><path d="M100 14Q96 150 100 288"></path><path d="M100 60Q87 57 74 44M100 68Q113 65 126 52M100 95Q81 92 62 79M100 103Q119 100 138 87M100 130Q78 127 56 114M100 138Q122 135 144 122M100 165Q78 162 56 149M100 173Q122 170 144 157M100 200Q81 197 62 184M100 208Q119 205 138 192M100 235Q85 232 70 219M100 243Q115 240 130 227"></path></g></g><g transform="translate(95 30) rotate(24 100 150)"><g class="sway" style="animation-delay: -6s"><path d="M100 10C40 70 30 190 100 290C170 190 160 70 100 10Z"></path><path d="M100 14Q96 150 100 288"></path><path d="M100 60Q87 57 74 44M100 68Q113 65 126 52M100 95Q81 92 62 79M100 103Q119 100 138 87M100 130Q78 127 56 114M100 138Q122 135 144 122M100 165Q78 162 56 149M100 173Q122 170 144 157M100 200Q81 197 62 184M100 208Q119 205 138 192"></path></g></g></svg>
+  <div class="wrap enq-grid">
+    <div class="enq-copy">
+      <p class="eyebrow"><b>07</b> Enquire</p>
+      <h2 class="display enq-h" id="enq-h">Let’s make your next moment unforgettable.</h2>
+      <p class="lead">Tell us a little about your plans. We’ll get back with availability, ideas and a tailored quote.</p>
+      <div class="contact-alt">
+        <a href="https://wa.me/919930687694"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 3.6 17.3L2.5 21.5l4.3-1.1A11 11 0 0 0 20.5 3.5z"></path><path d="M8.5 8.5c.5 2.5 2.5 5 5 6l1.5-1.5 2.5 1-.5 2c-4.5.5-9.5-4.5-9-9l2-.5 1 2.5z"></path></svg>WhatsApp: +91 99306 87694</a>
+        <a href="mailto:pranaydingankar2003@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>pranaydingankar2003@gmail.com</a>
+      </div>
+    </div>
+    <div class="form-card">
+      <form data-if="showForm" novalidate="" data-enquiry aria-describedby="form-req">
+          <div data-if="showInvalid" hidden class="alert" role="alert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7.5v6M12 16.5v.5"></path></svg><span>Please fix the 0 highlighted fields below.</span></div>
+          <div data-if="showError" hidden class="alert" role="alert"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 7.5v6M12 16.5v.5"></path></svg><span>Something went wrong sending your enquiry. Please try again, or reach us on WhatsApp.</span></div>
+          <p class="f-hint" id="form-req" style="margin: 0 0 20px">Fields marked <span style="color: #FF5A5F">*</span> are required.</p>
+          <div class="form-grid">
+            <div class="f">
+              <label for="f-name">Full name<span class="req" aria-hidden="true">*</span></label>
+              <input id="f-name" name="name" type="text" autocomplete="name" class="f-in" placeholder="Your full name" required="" aria-required="true" aria-invalid="false" aria-describedby="e-name">
+              <p data-if="err.name" hidden class="f-err" id="e-name"></p>
+            </div>
+            <div class="f">
+              <label for="f-email">Email address<span class="req" aria-hidden="true">*</span></label>
+              <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" class="f-in" placeholder="you@example.com" required="" aria-required="true" aria-invalid="false" aria-describedby="e-email">
+              <p data-if="err.email" hidden class="f-err" id="e-email"></p>
+            </div>
+            <div class="f">
+              <label for="f-phone">Phone number<span class="req" aria-hidden="true">*</span></label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" class="f-in" placeholder="+91 98XXX XXXXX" required="" aria-required="true" aria-invalid="false" aria-describedby="e-phone">
+              <p data-if="err.phone" hidden class="f-err" id="e-phone"></p>
+            </div>
+            <div class="f">
+              <label for="f-type">Photoshoot type<span class="req" aria-hidden="true">*</span></label>
+              <select id="f-type" name="type" class="f-in" required="" aria-required="true" aria-invalid="false" aria-describedby="e-type">
+                <option value="">Select a photoshoot</option>
+                <option value="Wedding Photography">Wedding Photography</option>
+                <option value="Pre-Wedding Photoshoot">Pre-Wedding Photoshoot</option>
+                <option value="Engagement Photography">Engagement Photography</option>
+                <option value="Couple Photoshoot">Couple Photoshoot</option>
+                <option value="Maternity &amp; Pregnancy Photoshoot">Maternity &amp; Pregnancy Photoshoot</option>
+                <option value="Birthday Photography">Birthday Photography</option>
+                <option value="Corporate Photography">Corporate Photography</option>
+                <option value="Something else">Something else</option>
+              </select>
+              <p data-if="err.type" hidden class="f-err" id="e-type"></p>
+            </div>
+            <div class="f">
+              <label for="f-date">Preferred event date <span class="opt">(optional)</span></label>
+              <input id="f-date" name="date" type="date" class="f-in" aria-invalid="false" aria-describedby="e-date">
+              <p data-if="err.date" hidden class="f-err" id="e-date"></p>
+            </div>
+            <div class="f">
+              <label for="f-loc">Event location <span class="opt">(optional)</span></label>
+              <input id="f-loc" name="location" type="text" autocomplete="address-level2" class="f-in" placeholder="City or venue">
+            </div>
+            <div class="f full">
+              <label for="f-msg">Additional message <span class="opt">(optional)</span></label>
+              <textarea id="f-msg" name="message" class="f-in" placeholder="Number of days, functions, guest count, ideas you love…"></textarea>
+            </div>
+          </div>
+          <div class="submit-row">
+            <button type="submit" class="btn btn-red"><span data-text="submitLabel">Send enquiry</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+            </button>
+            <p class="consent">We’ll only use your details to respond to this enquiry.</p>
+          </div>
+        </form>
+      <div data-if="showSent" hidden class="sent" role="status">
+          <span class="tick"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>
+          <h3>Thank you, <span data-text="firstName">there</span>.</h3>
+          <p>Your <span data-text="sentType">photoshoot</span> enquiry is with us. We’ll be in touch on <span data-text="sentPhone">phone</span> or by email within [response time].</p>
+          <p class="dev-note">Design preview: the form validates fully, but nothing is sent yet. Connect <code>submitEnquiry()</code> to your backend or WhatsApp before launch.</p>
+          <button type="button" class="btn btn-ghost" data-act="resetForm">Send another enquiry</button>
+        </div>
+    </div>
+  </div>
+</section>
+</main>
+<!-- ================= FOOTER ================= -->
+<footer class="footer" aria-labelledby="ft-h">
+  <div class="wrap">
+    <h2 class="sr" id="ft-h">Footer</h2>
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <a href="#top" class="ft-logo" aria-label="Markography Clicks — back to top">
+          <svg class="ft-seal" viewBox="0 0 300 300" aria-hidden="true">
+            <defs><path id="ftSealPath" d="M150,150 m-112,0 a112,112 0 1,1 224,0 a112,112 0 1,1 -224,0"></path></defs>
+            <circle class="seal-outer" cx="150" cy="150" r="143"></circle>
+            <g class="seal-spin"><circle class="seal-knurl" cx="150" cy="150" r="134"></circle><text class="seal-txt"><textPath href="#ftSealPath" textLength="690" lengthAdjust="spacing">MARKOGRAPHY CLICKS · MARKOGRAPHY CLICKS ·</textPath></text></g>
+            <circle class="seal-ring" cx="150" cy="150" r="92" stroke-width="4"></circle>
+            <text class="seal-m" x="140" y="192" text-anchor="middle" style="font: 400 120px 'Anton', Impact, sans-serif">M</text>
+            <text class="seal-c" x="198" y="206" text-anchor="middle" style="font: italic 400 96px 'Instrument Serif', Georgia, serif">c</text>
+          </svg>
+        </a>
+        <p>Markography Clicks — wedding and portrait photographer in Mumbai, India. Candid, emotional photography for couples, families and brands.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram (add profile link)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"></circle></svg></a>
+          <a href="#" aria-label="Facebook (add page link)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"></path></svg></a>
+          <a href="#" aria-label="YouTube (add channel link)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="4"></rect><path d="M10 9.5v5l4.5-2.5z" fill="currentColor"></path></svg></a>
+          <a href="https://wa.me/919930687694" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 3.6 17.3L2.5 21.5l4.3-1.1A11 11 0 0 0 20.5 3.5z"></path><path d="M8.5 8.5c.5 2.5 2.5 5 5 6l1.5-1.5 2.5 1-.5 2c-4.5.5-9.5-4.5-9-9l2-.5 1 2.5z"></path></svg></a>
+        </div>
+      </div>
+      <nav class="ft-col" aria-label="Quick links">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#top">Home</a></li>
+          <li><a href="About.html">About</a></li>
+          <li><a href="Services.html">Services</a></li>
+          <li><a href="Work.html">Our Work</a></li>
+          <li><a href="#process">How we work</a></li>
+          <li><a href="#stories">Testimonials</a></li>
+          <li><a href="Faq.html">FAQ</a></li>
+          <li><a href="Contact.html">Enquire</a></li>
+        </ul>
+      </nav>
+      <nav class="ft-col" aria-label="Services">
+        <h3>Services</h3>
+        <ul>
+            <li><a href="Wedding.html">Wedding</a></li>
+            <li><a href="PreWedding.html">Pre-Wedding</a></li>
+            <li><a href="Engagement.html">Engagement</a></li>
+            <li><a href="Couple.html">Couples</a></li>
+            <li><a href="Maternity.html">Maternity &amp; Pregnancy</a></li>
+            <li><a href="Birthday.html">Birthdays</a></li>
+            <li><a href="Corporate.html">Corporate</a></li>
+        </ul>
+      </nav>
+      <div class="ft-col">
+        <h3>Contact</h3>
+        <ul>
+          <li><a href="tel:+919930687694"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"></path></svg>+91 99306 87694</a></li>
+          <li><a href="mailto:pranaydingankar2003@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="M3 7l9 6 9-6"></path></svg>pranaydingankar2003@gmail.com</a></li>
+          <li><a href="Contact.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"></path><circle cx="12" cy="9" r="2.5"></circle></svg>Akurli Road, Kandivali East, Mumbai 400101</a></li>
+          <li><a href="https://wa.me/919930687694"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 3.5A11 11 0 0 0 3.6 17.3L2.5 21.5l4.3-1.1A11 11 0 0 0 20.5 3.5z"></path></svg>Chat on WhatsApp</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="ft-word" aria-hidden="true">Markography</p>
+    <div class="ft-bottom">
+      <span>© <span data-year>2027</span> Markography Clicks. All rights reserved.</span>
+      <a href="#top">Back to top
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"></path></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+</div>
+<script type="application/json" id="photo-data">
+[
+{"cat":"Wedding","r":"45","tone":"gold","pos":"52% 50%","cap":"Varmala at golden hour","alt":"Bride and groom in rose garlands, foreheads together and hands joined","src":"assets/cd0e9ce6d360b9172f06e2342380ac0b.jpg","srcset":"assets/cd0e9ce6d360b9172f06e2342380ac0b-480.jpg 480w, assets/cd0e9ce6d360b9172f06e2342380ac0b-800.jpg 800w, assets/cd0e9ce6d360b9172f06e2342380ac0b.jpg 1324w"},
+{"cat":"Pre-Wedding","r":"32","tone":"dusk","pos":"60% 60%","cap":"Fort ramparts at dusk","alt":"Couple walking arm in arm past a white heritage building","src":"assets/548f0fb2fc6eac94fac8d1cec4271073.jpg","srcset":"assets/548f0fb2fc6eac94fac8d1cec4271073-480.jpg 480w, assets/548f0fb2fc6eac94fac8d1cec4271073-800.jpg 800w, assets/548f0fb2fc6eac94fac8d1cec4271073.jpg 1324w"},
+{"cat":"Maternity","r":"34","tone":"ivory","pos":"50% 60%","cap":"Window-light maternity portrait","alt":"Expecting mother in a cream saree resting her eyes under a tree","src":"assets/b8e183daa8d68176dda19a9976603d3b.jpg","srcset":"assets/b8e183daa8d68176dda19a9976603d3b-480.jpg 480w, assets/b8e183daa8d68176dda19a9976603d3b.jpg 672w"},
+{"cat":"Wedding","r":"23","tone":"ember","pos":"50% 40%","cap":"Bridal portrait in red","alt":"Smiling bride in a red veil and gold jewellery, looking down","src":"assets/91089ce8145031a47133087360325e84.jpg","srcset":"assets/91089ce8145031a47133087360325e84-480.jpg 480w, assets/91089ce8145031a47133087360325e84.jpg 604w"},
+{"cat":"Engagement","r":"11","tone":"rose","pos":"55% 90%","cap":"Ring ceremony close-up","alt":"Couple holding up two engagement rings","src":"assets/319f73f939a63b3171c1b78cb18a0239.jpg","srcset":"assets/319f73f939a63b3171c1b78cb18a0239-480.jpg 480w, assets/319f73f939a63b3171c1b78cb18a0239-800.jpg 800w, assets/319f73f939a63b3171c1b78cb18a0239.jpg 1324w"},
+{"cat":"Corporate","r":"45","tone":"teal","pos":"60% 30%","cap":"Executive headshot","alt":"Smiling woman in glasses and a cream blazer in a bright office","src":"assets/8c7a9b49dc42b358b61114da195e679c.jpg"},
+{"cat":"Birthday","r":"11","tone":"marigold","pos":"48% 50%","cap":"First birthday, cake moment","alt":"Birthday cake with cream icing and pink flowers","src":"assets/d4a3c879956e7f5831123c8778d186c0.jpg","srcset":"assets/d4a3c879956e7f5831123c8778d186c0-480.jpg 480w, assets/d4a3c879956e7f5831123c8778d186c0-800.jpg 800w, assets/d4a3c879956e7f5831123c8778d186c0.jpg 1324w"},
+{"cat":"Couple","r":"34","tone":"rose","pos":"72% 60%","cap":"Sunrise on the beach","alt":"Couple standing in a painted fishing boat on a palm-lined beach","src":"assets/d22da98e0ddfbb77470fe60132086f2d.jpg","srcset":"assets/d22da98e0ddfbb77470fe60132086f2d-480.jpg 480w, assets/d22da98e0ddfbb77470fe60132086f2d-800.jpg 800w, assets/d22da98e0ddfbb77470fe60132086f2d.jpg 1324w"},
+{"cat":"Wedding","r":"32","tone":"marigold","pos":"50% 40%","cap":"Pheras under marigold mandap","alt":"Laughing bride in yellow pouring rice over the groom under flower garlands","src":"assets/ca8bf6c5b3a2741555b0d23824f71e9d.jpg","srcset":"assets/ca8bf6c5b3a2741555b0d23824f71e9d-480.jpg 480w, assets/ca8bf6c5b3a2741555b0d23824f71e9d-800.jpg 800w, assets/ca8bf6c5b3a2741555b0d23824f71e9d.jpg 1290w"},
+{"cat":"Pre-Wedding","r":"45","tone":"ember","pos":"50% 60%","cap":"City lights, after dark","alt":"Bride in red leaning on the groom under a canopy of golden lights","src":"assets/db812cc7a83a65fed8b62cc55d8742a8.jpg","srcset":"assets/db812cc7a83a65fed8b62cc55d8742a8-480.jpg 480w, assets/db812cc7a83a65fed8b62cc55d8742a8.jpg 602w"},
+{"cat":"Engagement","r":"32","tone":"gold","pos":"50% 60%","cap":"Both families, one frame","alt":"Wedding ceremony under a flower-covered mandap with family seated around","src":"assets/560305d38da43c3723c2ef8e3c1f3c10.jpg","srcset":"assets/560305d38da43c3723c2ef8e3c1f3c10-480.jpg 480w, assets/560305d38da43c3723c2ef8e3c1f3c10-800.jpg 800w, assets/560305d38da43c3723c2ef8e3c1f3c10.jpg 1324w"},
+{"cat":"Maternity","r":"45","tone":"dusk","pos":"50% 20%","cap":"Outdoor maternity, flowing gown","alt":"Expecting mother in a teal gown beside pink bougainvillea","src":"assets/f58eaf65d63e8bf89ee8cfe211328b3a.jpg","srcset":"assets/f58eaf65d63e8bf89ee8cfe211328b3a-480.jpg 480w, assets/f58eaf65d63e8bf89ee8cfe211328b3a.jpg 602w"},
+{"cat":"Corporate","r":"32","tone":"teal","pos":"60% 50%","cap":"Conference keynote","alt":"Speaker with a microphone addressing a full auditorium","src":"assets/6d26c81d6122fc744ab3cf1993fbd3f1.jpg","srcset":"assets/6d26c81d6122fc744ab3cf1993fbd3f1-480.jpg 480w, assets/6d26c81d6122fc744ab3cf1993fbd3f1-800.jpg 800w, assets/6d26c81d6122fc744ab3cf1993fbd3f1.jpg 1324w"},
+{"cat":"Couple","r":"45","tone":"ember","pos":"18% 50%","cap":"Anniversary portrait, studio","alt":"Man kissing a woman’s forehead as her red dupatta flies in the wind","src":"assets/151479fcdace8f1aef8625b115b69d95.jpg","srcset":"assets/151479fcdace8f1aef8625b115b69d95-480.jpg 480w, assets/151479fcdace8f1aef8625b115b69d95-800.jpg 800w, assets/151479fcdace8f1aef8625b115b69d95.jpg 1324w"},
+{"cat":"Birthday","r":"32","tone":"gold","pos":"50% 60%","cap":"Three generations, one cake","alt":"Lit candles on a chocolate birthday cake","src":"assets/72fcec21f458b6acd270680212766be8.jpg","srcset":"assets/72fcec21f458b6acd270680212766be8-480.jpg 480w, assets/72fcec21f458b6acd270680212766be8-800.jpg 800w, assets/72fcec21f458b6acd270680212766be8.jpg 1324w"},
+{"cat":"Wedding","r":"45","tone":"dusk","pos":"88% 50%","cap":"Vidaai — the last look back","alt":"Bride in deep red putting on her earrings, seen in a mirror","src":"assets/6b00aef336d8cef53bf05e96bdedafcf.jpg","srcset":"assets/6b00aef336d8cef53bf05e96bdedafcf-480.jpg 480w, assets/6b00aef336d8cef53bf05e96bdedafcf-800.jpg 800w, assets/6b00aef336d8cef53bf05e96bdedafcf.jpg 1324w"}
+]
+</script>
+</body>
+</html>
