@@ -72,6 +72,14 @@
   const gsap = window.gsap;
   const ScrollTrigger = window.ScrollTrigger;
   let pinned = false;
+
+  /* Opened from another page with a section link (/#stories): building the pinned section
+     cancels the browser's own jump, so setupHz repeats it until the visitor does something. */
+  const nav = performance.getEntriesByType('navigation')[0];
+  let arriveAt = location.hash && nav && nav.type === 'navigate' ? document.getElementById(location.hash.slice(1)) : null;
+  ['wheel', 'touchstart', 'pointerdown', 'keydown', 'resize'].forEach((type) => {
+    window.addEventListener(type, () => { arriveAt = null; }, { passive: true, once: true });
+  });
   let hzIdx = 0;
   let tween = null;
   let frame = 0;
@@ -145,6 +153,7 @@
       ScrollTrigger.refresh();
     }
     applyParallax();
+    if (arriveAt) arriveAt.scrollIntoView({ behavior: 'instant' });
   }
 
   function goToSlide(i) {
