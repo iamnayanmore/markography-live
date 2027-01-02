@@ -19,9 +19,8 @@ export function start(root, port = 0) {
     const rule = rules.redirects.find((r) => r.source === path);
     if (rule) return redirect(rule.destination);
     if (path.length > 1 && path.endsWith('/')) return redirect('/' + path.replace(/^\/+|\/+$/g, ''));
-    if (path.endsWith('.html')) return redirect(path.slice(0, -5));
     const safe = normalize(path).replace(/^(\.\.[/\\])+/, '');
-    let file = [path === '/' ? 'index.html' : safe, safe + '.html'].map((f) => join(root, f)).find(isFile);
+    let file = [path === '/' ? 'index.html' : rules.rewrites.find((r) => r.source === path)?.destination || safe].map((f) => join(root, f)).find(isFile);
     const status = file ? 200 : 404;
     file ||= join(root, '404.html');
     const type = extname(file);

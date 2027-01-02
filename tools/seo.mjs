@@ -119,6 +119,12 @@ writeFileSync(join(ROOT, 'robots.txt'), 'User-agent: *\nAllow: /\n' + (site ? `\
 
 // vercel.json holds the redirects and cache rules. Netlify and Cloudflare Pages read the same rules from these two files.
 const host = JSON.parse(read('vercel.json'));
+// Every page is listed by name. Vercel's own "cleanUrls" setting is off because it strips .html first,
+// which sends an old address such as /About.html to /About (a 404) before our redirect is read.
+const named = listPages(ROOT).filter((f) => !['index.html', '404.html'].includes(f));
+host.rewrites = named.map((f) => ({ source: pathOf(f), destination: '/' + f }));
+host.redirects = host.redirects.filter((r) => r.source !== r.destination + '.html').concat(named.map((f) => ({ source: '/' + f, destination: pathOf(f), permanent: true })));
+writeFileSync(join(ROOT, 'vercel.json'), JSON.stringify(host, null, 2) + '\n');
 writeFileSync(join(ROOT, '_redirects'), host.redirects.map((r) => `${r.source} ${r.destination} 301`).join('\n') + '\n');
 writeFileSync(join(ROOT, '_headers'), host.headers.map((h) => `${h.source.replace('(.*)', '*')}\n${h.headers.map((x) => `  ${x.key}: ${x.value}`).join('\n')}`).join('\n') + '\n');
 

@@ -2,7 +2,7 @@
   "framework": null,
   "buildCommand": "node tests/check-seo.mjs",
   "outputDirectory": ".",
-  "cleanUrls": true,
+  "cleanUrls": false,
   "trailingSlash": false,
   "redirects": [
     {
@@ -94,6 +94,91 @@
       "source": "/index.html",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/about.html",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/faq.html",
+      "destination": "/faq",
+      "permanent": true
+    },
+    {
+      "source": "/privacy-policy.html",
+      "destination": "/privacy-policy",
+      "permanent": true
+    },
+    {
+      "source": "/services.html",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/services/birthday-photography.html",
+      "destination": "/services/birthday-photography",
+      "permanent": true
+    },
+    {
+      "source": "/services/corporate-photography.html",
+      "destination": "/services/corporate-photography",
+      "permanent": true
+    },
+    {
+      "source": "/services/couple-photoshoot.html",
+      "destination": "/services/couple-photoshoot",
+      "permanent": true
+    },
+    {
+      "source": "/services/engagement-photography.html",
+      "destination": "/services/engagement-photography",
+      "permanent": true
+    },
+    {
+      "source": "/services/maternity-photoshoot.html",
+      "destination": "/services/maternity-photoshoot",
+      "permanent": true
+    },
+    {
+      "source": "/services/pre-wedding-photoshoot.html",
+      "destination": "/services/pre-wedding-photoshoot",
+      "permanent": true
+    },
+    {
+      "source": "/services/wedding-photography.html",
+      "destination": "/services/wedding-photography",
+      "permanent": true
+    },
+    {
+      "source": "/thank-you.html",
+      "destination": "/thank-you",
+      "permanent": true
+    },
+    {
+      "source": "/work.html",
+      "destination": "/work",
+      "permanent": true
+    },
+    {
+      "source": "/work/bougainvillea-maternity.html",
+      "destination": "/work/bougainvillea-maternity",
+      "permanent": true
+    },
+    {
+      "source": "/work/rice-and-laughter-wedding.html",
+      "destination": "/work/rice-and-laughter-wedding",
+      "permanent": true
+    },
+    {
+      "source": "/work/stone-arches-pre-wedding.html",
+      "destination": "/work/stone-arches-pre-wedding",
+      "permanent": true
     }
   ],
   "headers": [
@@ -132,6 +217,76 @@
           "value": "public, max-age=2592000"
         }
       ]
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/about",
+      "destination": "/about.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact.html"
+    },
+    {
+      "source": "/faq",
+      "destination": "/faq.html"
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/privacy-policy.html"
+    },
+    {
+      "source": "/services",
+      "destination": "/services.html"
+    },
+    {
+      "source": "/services/birthday-photography",
+      "destination": "/services/birthday-photography.html"
+    },
+    {
+      "source": "/services/corporate-photography",
+      "destination": "/services/corporate-photography.html"
+    },
+    {
+      "source": "/services/couple-photoshoot",
+      "destination": "/services/couple-photoshoot.html"
+    },
+    {
+      "source": "/services/engagement-photography",
+      "destination": "/services/engagement-photography.html"
+    },
+    {
+      "source": "/services/maternity-photoshoot",
+      "destination": "/services/maternity-photoshoot.html"
+    },
+    {
+      "source": "/services/pre-wedding-photoshoot",
+      "destination": "/services/pre-wedding-photoshoot.html"
+    },
+    {
+      "source": "/services/wedding-photography",
+      "destination": "/services/wedding-photography.html"
+    },
+    {
+      "source": "/thank-you",
+      "destination": "/thank-you.html"
+    },
+    {
+      "source": "/work",
+      "destination": "/work.html"
+    },
+    {
+      "source": "/work/bougainvillea-maternity",
+      "destination": "/work/bougainvillea-maternity.html"
+    },
+    {
+      "source": "/work/rice-and-laughter-wedding",
+      "destination": "/work/rice-and-laughter-wedding.html"
+    },
+    {
+      "source": "/work/stone-arches-pre-wedding",
+      "destination": "/work/stone-arches-pre-wedding.html"
     }
   ]
 }
