@@ -2,10 +2,12 @@
 //   node tests/check-width.mjs
 // Set CHROME=/path/to/chrome if Chrome is not in the usual place.
 import { spawn } from 'node:child_process';
-import { existsSync, mkdtempSync, readdirSync, rmSync } from 'node:fs';
+import { existsSync, mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join, dirname } from 'node:path';
-import { fileURLToPath, pathToFileURL } from 'node:url';
+import { fileURLToPath } from 'node:url';
+import { listPages, pathOf } from '../tools/pages.mjs';
+import { start } from '../tools/serve.mjs';
 
 const ROOT = process.argv[2] || join(dirname(fileURLToPath(import.meta.url)), '..');
 const SIZES = [[320, 568], [360, 740], [390, 844], [430, 932], [768, 1024], [844, 390], [1024, 768], [1280, 800], [1440, 900]];
@@ -58,7 +60,8 @@ const measure = `(async () => {
   return { ready: document.readyState, screen, width, hidden, wide: wide.slice(0, 3).map((e) => e.tagName.toLowerCase() + '.' + (e.getAttribute('class') || '')) };
 })()`;
 
-const pages = readdirSync(ROOT).filter((f) => f.endsWith('.html')).sort();
+const { url: base } = await start(ROOT);
+const pages = listPages(ROOT);
 const queue = [...pages];
 const problems = [];
 let checks = 0;
@@ -68,9 +71,9 @@ async function worker() {
   const { sessionId } = await send('Target.attachToTarget', { targetId, flatten: true });
   const page = (method, params) => send(method, params, sessionId);
   await page('Page.enable');
-  await page('Page.addScriptToEvaluateOnNewDocument', { source: "sessionStorage.setItem('markography-intro', '1')" });
+  await page('Page.addScriptToEvaluateOnNewDocument', { source: "localStorage.setItem('markography-intro', '1')" });
   for (let file; (file = queue.shift());) {
-    const url = pathToFileURL(join(ROOT, file)).href;
+    const url = base + pathOf(file);
     for (const [width, height] of SIZES) {
       const mobile = width < 1000;
       await page('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile });

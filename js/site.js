@@ -6,6 +6,18 @@
   const show = (name, on) => $$('[data-if="' + name + '"]').forEach((el) => el.toggleAttribute('hidden', !on)); // icons are SVG, which has no .hidden
   const setText = (name, v) => $$('[data-text="' + name + '"]').forEach((el) => { el.textContent = v; });
 
+  /* ---------- Analytics ----------
+     Does nothing until a GA4 ID is added to site.config.json. Sends only the kind of action, never what someone typed. */
+  const track = (name, params) => { if (window.gtag) window.gtag('event', name, params || {}); };
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href]');
+    if (!a) return;
+    const href = a.getAttribute('href');
+    if (href.startsWith('https://wa.me/')) track('whatsapp_click');
+    else if (href.startsWith('tel:')) track('phone_click');
+    else if (href.startsWith('mailto:')) track('email_click');
+  });
+
   /* ---------- Connect your enquiry form here ----------
      Must return a Promise. NOTHING IS SENT until you do this. Example:
        return fetch('/api/enquiry', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
@@ -158,7 +170,8 @@
       name: f.name.trim(), email: f.email.trim(), phone: normalisePhone(f.phone), submittedAt: new Date().toISOString()
     });
     setSending(true);
-    submitEnquiry(payload).then(() => {
+    submitEnquiry(payload).then((result) => {
+      if (!(result && result.preview)) track('enquiry_sent', { service: f.type }); // the preview version sends nothing, so it is not counted
       setText('firstName', f.name.trim().split(/\s+/)[0]);
       setText('sentType', f.type.toLowerCase().replace('something else', 'photoshoot'));
       setText('sentPhone', f.phone);

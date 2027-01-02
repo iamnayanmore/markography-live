@@ -1,0 +1,6 @@
+[build]
+  command = "node tests/check-seo.mjs"
+  publish = "."
+
+[build.environment]
+  NODE_VERSION = "22"

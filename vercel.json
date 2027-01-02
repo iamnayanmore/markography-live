@@ -1,0 +1,137 @@
+{
+  "framework": null,
+  "buildCommand": "node tests/check-seo.mjs",
+  "outputDirectory": ".",
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/About.html",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/Services.html",
+      "destination": "/services",
+      "permanent": true
+    },
+    {
+      "source": "/Work.html",
+      "destination": "/work",
+      "permanent": true
+    },
+    {
+      "source": "/Contact.html",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/Faq.html",
+      "destination": "/faq",
+      "permanent": true
+    },
+    {
+      "source": "/Privacy.html",
+      "destination": "/privacy-policy",
+      "permanent": true
+    },
+    {
+      "source": "/ThankYou.html",
+      "destination": "/thank-you",
+      "permanent": true
+    },
+    {
+      "source": "/Wedding.html",
+      "destination": "/services/wedding-photography",
+      "permanent": true
+    },
+    {
+      "source": "/PreWedding.html",
+      "destination": "/services/pre-wedding-photoshoot",
+      "permanent": true
+    },
+    {
+      "source": "/Engagement.html",
+      "destination": "/services/engagement-photography",
+      "permanent": true
+    },
+    {
+      "source": "/Couple.html",
+      "destination": "/services/couple-photoshoot",
+      "permanent": true
+    },
+    {
+      "source": "/Maternity.html",
+      "destination": "/services/maternity-photoshoot",
+      "permanent": true
+    },
+    {
+      "source": "/Birthday.html",
+      "destination": "/services/birthday-photography",
+      "permanent": true
+    },
+    {
+      "source": "/Corporate.html",
+      "destination": "/services/corporate-photography",
+      "permanent": true
+    },
+    {
+      "source": "/Album.html",
+      "destination": "/work/rice-and-laughter-wedding",
+      "permanent": true
+    },
+    {
+      "source": "/StoryPreWedding.html",
+      "destination": "/work/stone-arches-pre-wedding",
+      "permanent": true
+    },
+    {
+      "source": "/StoryMaternity.html",
+      "destination": "/work/bougainvillea-maternity",
+      "permanent": true
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/css/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/js/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/fonts/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    }
+  ]
+}

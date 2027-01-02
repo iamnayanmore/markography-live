@@ -30,7 +30,7 @@
     rows.forEach((r) => r.classList.toggle('is-active', r === row));
     const from = $('img', row);
     const img = $('.svc-preview img', stage);
-    img.srcset = from.srcset;
+    img.srcset = $('source[type="image/webp"]', row).srcset;
     img.src = from.getAttribute('src');
     img.alt = row.dataset.alt;
     img.style.objectPosition = from.style.objectPosition;
@@ -214,7 +214,7 @@
 
   function beginExit() {
     count.textContent = '100';
-    try { sessionStorage.setItem('markography-intro', '1'); } catch (e) {}
+    try { localStorage.setItem('markography-intro', '1'); } catch (e) {}
     loader.classList.add('is-exit');
     site.classList.remove('is-loading');
     setTimeout(() => {
@@ -225,8 +225,8 @@
   }
 
   const reduce = reducedMotion();
-  const MIN = reduce ? 700 : 2700;
-  const MAX = 5000;
+  const MIN = reduce ? 300 : 1200; // short, so it never keeps people from the page
+  const MAX = 2500;
   const SHOT = 620;
   const easeOut = (t) => 1 - Math.pow(1 - t, 3);
   const easeIn = (t) => t * t * t;
